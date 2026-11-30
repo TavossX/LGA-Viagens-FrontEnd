@@ -1,0 +1,89 @@
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('./branding/Funnel/Funnel/FunnelSans-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('./branding/Funnel/Funnel/FunnelSans-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('./branding/Funnel/Funnel/FunnelSans-Bold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('./branding/Funnel/Funnel/FunnelSans-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Funnel Sans';
+  src: url('./branding/Funnel/Funnel/FunnelSans-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  isolation: isolate;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  border-radius: 0 0 0.5rem 0;
+  background: #fff;
+  color: #14243a;
+  font: 600 0.875rem/1 'Funnel Sans', system-ui, sans-serif;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 27, 61, 0.15);
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+:focus-visible {
+  outline: 3px solid #0067c4;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #d9eaf8;
+  color: #002b5f;
+}
